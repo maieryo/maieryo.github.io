@@ -18,12 +18,18 @@ author_profile: true
 ## Research Articles
 <ol reversed>
   <li>
+    <img src="/assets/BehavioralSciences.png" alt="Behavioral Sciences" width="75" style="float:left; margin-right:10px;"/>
+    Huang, Y., Maie, R., Sugiura, M., & Jeong, H. (2027). Self-involvement and language dominance in the moral foreign language effect among Japanese–English bilinguals. 
+    <i>Behavioral Sciences</i>.
+    <div style="clear:both;"></div>
+  </li>
+  <br/>
+  <li>
     <img src="/assets/TQ.png" alt="TESOL Quarterly" width="75" style="float:left; margin-right:10px;"/>
     Maie, R., & Uchihara, T. (2026). Cumulative testing for learning spoken vocabulary. 
     <i>TESOL Quarterly</i>.
     <a href="https://doi.org/10.1002/tesq.70085">[Open Access]</a>
     <div style="clear:both;"></div>
-    
   </li>
   <br/>
   <li>
