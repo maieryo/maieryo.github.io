@@ -18,7 +18,7 @@ author_profile: true
 ## Research Articles
 <ol reversed>
   <li>
-    <img src="/assets/BehavioralSciences.png" alt="Behavioral Sciences" width="75" style="float:left; margin-right:10px;"/>
+    <img src="/assets/BS.png" alt="Behavioral Sciences" width="75" style="float:left; margin-right:10px;"/>
     Huang, Y., Maie, R., Sugiura, M., & Jeong, H. (2027). Self-involvement and language dominance in the moral foreign language effect among Japanese–English bilinguals. 
     <i>Behavioral Sciences</i>.
     <div style="clear:both;"></div>
